@@ -22,4 +22,6 @@ There are endless project management offerings out there today, but we see a gap
 ## How does Cuttlefish work?
 Cuttlefish consists of an [Angular]() frontend (in `ClientApp/`) and [ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/introduction-to-aspnet-core?view=aspnetcore-6.0) backend.
 
-To maintain the free price and encourage collaboration from anyone, Cuttlefish is deployed and maintained on a per-adoption basis. Each adopter is responsible for managing Cuttlefish as one of its microservices. Since the backend is built with ASP.NET, it's best deployed as an [Azure Web App](https://azure.microsoft.com/en-us/products/app-service/web/), but it's possible to deploy with other methods after some tuning. See our guide on [How to deploy Cuttlefish as an Azure Web App]().
+To maintain the free price and encourage collaboration from anyone, Cuttlefish is deployed and maintained on a per-adoption basis. Each adopter is responsible for managing Cuttlefish as one of its microservices. Since the backend is built with ASP.NET, it's best deployed as an [Azure Web App](https://azure.microsoft.com/en-us/products/app-service/web/), but it's possible to deploy with other methods after some tuning. See our guide on [How to deploy Cuttlefish as an Azure Web App](https://github.com/NathanJesudason/Cuttlefish/wiki/How-to-deploy-Cuttlefish-as-an-Azure-Web-App).
+
+For developing locally, see [our README](https://github.com/NathanJesudason/Cuttlefish#readme) for more info.
