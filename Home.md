@@ -1,5 +1,7 @@
 # Cuttlefish
-<img src="https://github.com/NathanJesudason/Cuttlefish/blob/main/ClientApp/src/assets/cuttlefish_logo.png" width="300px" alt="Cuttlefish Logo" >
+<p align="center">
+  <img src="https://github.com/NathanJesudason/Cuttlefish/blob/main/ClientApp/src/assets/cuttlefish_logo.png" width="300px" alt="Cuttlefish Logo" />
+</p>
 
 Cuttlefish is an open-source project management software that maintains important agile-focused features like Gantt charts and sprint management.
 
