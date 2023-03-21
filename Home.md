@@ -12,6 +12,7 @@ Cuttlefish is an open-source project management software that maintains importan
 * [Sebastian Hardin](https://github.com/hardins01), frontend/functionality focus
 * [Stef Timmermans](https://github.com/stef-timmermans), frontend/design focus
 
+Reach out to us by [submitting an issue](https://github.com/NathanJesudason/Cuttlefish/issues) with any questions or bugs to report.
 
 ## What is project management?
 In general, project management software aims to help professional teams of any size keep track of their long term efforts. Without a centralized place to keep track of everything, it's too easy for things to get lost.
